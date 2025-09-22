@@ -1,7 +1,12 @@
 #include <iostream>
 
-#include "src/hello.hpp"
-
+#include "src/IncOne.hpp"
 int main() {
-  // Your driver program goes here
+  int num;
+  std::cout << "Enter a Number:" << std::endl;
+  std::cin >> num;
+
+  std::cout << passByValue(num) << std::endl;
+  passByRef(num);
+  std::cout << num << std::endl;
 }
